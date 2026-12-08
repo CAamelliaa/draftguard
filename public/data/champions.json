@@ -1,0 +1,676 @@
+[
+  {
+    "id": 1,
+    "name": "Aatrox",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "engage tankiness"
+  },
+  {
+    "id": 2,
+    "name": "Ahri",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "roam pick"
+  },
+  {
+    "id": 3,
+    "name": "Akali",
+    "roles": [
+      "MID",
+      "TOP"
+    ],
+    "damage": "AP",
+    "difficulty": 3,
+    "tagline": "assassin flank"
+  },
+  {
+    "id": 4,
+    "name": "Alistar",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "engage support"
+  },
+  {
+    "id": 5,
+    "name": "Amumu",
+    "roles": [
+      "JG"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "teamfight engage"
+  },
+  {
+    "id": 6,
+    "name": "Aphelios",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 3,
+    "tagline": "scaling ADC"
+  },
+  {
+    "id": 7,
+    "name": "Ashe",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "utility ADC"
+  },
+  {
+    "id": 8,
+    "name": "Azir",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 3,
+    "tagline": "late scaling"
+  },
+  {
+    "id": 9,
+    "name": "Braum",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "peel support"
+  },
+  {
+    "id": 10,
+    "name": "Caitlyn",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "lane poke"
+  },
+  {
+    "id": 11,
+    "name": "Camille",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AD",
+    "difficulty": 3,
+    "tagline": "side split"
+  },
+  {
+    "id": 12,
+    "name": "Cassiopeia",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 3,
+    "tagline": "dps mid"
+  },
+  {
+    "id": 13,
+    "name": "Diana",
+    "roles": [
+      "JG",
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "burst engage"
+  },
+  {
+    "id": 14,
+    "name": "Draven",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 3,
+    "tagline": "snowball ADC"
+  },
+  {
+    "id": 15,
+    "name": "Ekko",
+    "roles": [
+      "JG",
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "skirmish"
+  },
+  {
+    "id": 16,
+    "name": "Elise",
+    "roles": [
+      "JG"
+    ],
+    "damage": "AP",
+    "difficulty": 3,
+    "tagline": "early invade"
+  },
+  {
+    "id": 17,
+    "name": "Ezreal",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "safe poke"
+  },
+  {
+    "id": 18,
+    "name": "Fiora",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AD",
+    "difficulty": 3,
+    "tagline": "side carry"
+  },
+  {
+    "id": 19,
+    "name": "Galio",
+    "roles": [
+      "MID",
+      "SUP"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "engage mid"
+  },
+  {
+    "id": 20,
+    "name": "Gnar",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "teamfight top"
+  },
+  {
+    "id": 21,
+    "name": "Gragas",
+    "roles": [
+      "JG",
+      "TOP"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "disrupt"
+  },
+  {
+    "id": 22,
+    "name": "Gwen",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "duelist"
+  },
+  {
+    "id": 23,
+    "name": "Irelia",
+    "roles": [
+      "TOP",
+      "MID"
+    ],
+    "damage": "AD",
+    "difficulty": 3,
+    "tagline": "skirmish"
+  },
+  {
+    "id": 24,
+    "name": "Janna",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "disengage"
+  },
+  {
+    "id": 25,
+    "name": "Jarvan IV",
+    "roles": [
+      "JG"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "engage jungler"
+  },
+  {
+    "id": 26,
+    "name": "Jax",
+    "roles": [
+      "TOP",
+      "JG"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "late duelist"
+  },
+  {
+    "id": 27,
+    "name": "Jhin",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "trap poke"
+  },
+  {
+    "id": 28,
+    "name": "Jinx",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "siege ADC"
+  },
+  {
+    "id": 29,
+    "name": "Karma",
+    "roles": [
+      "SUP",
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "lane support"
+  },
+  {
+    "id": 30,
+    "name": "Kassadin",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 3,
+    "tagline": "late assassin"
+  },
+  {
+    "id": 31,
+    "name": "Kayn",
+    "roles": [
+      "JG"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "adaptive jungle"
+  },
+  {
+    "id": 32,
+    "name": "Kennen",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "teamfight top"
+  },
+  {
+    "id": 33,
+    "name": "Kha'Zix",
+    "roles": [
+      "JG"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "pick jungler"
+  },
+  {
+    "id": 34,
+    "name": "Leona",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "hard engage"
+  },
+  {
+    "id": 35,
+    "name": "Lulu",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "enchanter"
+  },
+  {
+    "id": 36,
+    "name": "Lux",
+    "roles": [
+      "MID",
+      "SUP"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "poke"
+  },
+  {
+    "id": 37,
+    "name": "Malphite",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "engage tank"
+  },
+  {
+    "id": 38,
+    "name": "Maokai",
+    "roles": [
+      "TOP",
+      "SUP"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "tank utility"
+  },
+  {
+    "id": 39,
+    "name": "Miss Fortune",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "lane shove"
+  },
+  {
+    "id": 40,
+    "name": "Nami",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "enchanter"
+  },
+  {
+    "id": 41,
+    "name": "Nautilus",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "hook engage"
+  },
+  {
+    "id": 42,
+    "name": "Orianna",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "teamfight mid"
+  },
+  {
+    "id": 43,
+    "name": "Ornn",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "tank upgrade"
+  },
+  {
+    "id": 44,
+    "name": "Rakan",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "engage support"
+  },
+  {
+    "id": 45,
+    "name": "Rell",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "engage support"
+  },
+  {
+    "id": 46,
+    "name": "Renekton",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "lane bully"
+  },
+  {
+    "id": 47,
+    "name": "Sejuani",
+    "roles": [
+      "JG"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "tank jungler"
+  },
+  {
+    "id": 48,
+    "name": "Senna",
+    "roles": [
+      "SUP",
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "scaling utility"
+  },
+  {
+    "id": 49,
+    "name": "Sett",
+    "roles": [
+      "TOP"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "brawler"
+  },
+  {
+    "id": 50,
+    "name": "Sivir",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "wave clear"
+  },
+  {
+    "id": 51,
+    "name": "Smolder",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "stacking ADC"
+  },
+  {
+    "id": 52,
+    "name": "Sylas",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 3,
+    "tagline": "steal ult"
+  },
+  {
+    "id": 53,
+    "name": "Syndra",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "burst mid"
+  },
+  {
+    "id": 54,
+    "name": "Thresh",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AD",
+    "difficulty": 3,
+    "tagline": "playmaking support"
+  },
+  {
+    "id": 55,
+    "name": "Tristana",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "all-in ADC"
+  },
+  {
+    "id": 56,
+    "name": "Vi",
+    "roles": [
+      "JG"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "engage jungler"
+  },
+  {
+    "id": 57,
+    "name": "Viego",
+    "roles": [
+      "JG"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "reset jungler"
+  },
+  {
+    "id": 58,
+    "name": "Viktor",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "scaling mid"
+  },
+  {
+    "id": 59,
+    "name": "Wukong",
+    "roles": [
+      "JG",
+      "TOP"
+    ],
+    "damage": "AD",
+    "difficulty": 1,
+    "tagline": "teamfight"
+  },
+  {
+    "id": 60,
+    "name": "Xayah",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 2,
+    "tagline": "self peel ADC"
+  },
+  {
+    "id": 61,
+    "name": "Yasuo",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AD",
+    "difficulty": 3,
+    "tagline": "wall carry"
+  },
+  {
+    "id": 62,
+    "name": "Yone",
+    "roles": [
+      "MID",
+      "TOP"
+    ],
+    "damage": "AD",
+    "difficulty": 3,
+    "tagline": "skirmish"
+  },
+  {
+    "id": 63,
+    "name": "Zeri",
+    "roles": [
+      "ADC"
+    ],
+    "damage": "AD",
+    "difficulty": 3,
+    "tagline": "move-speed ADC"
+  },
+  {
+    "id": 64,
+    "name": "Ziggs",
+    "roles": [
+      "MID",
+      "ADC"
+    ],
+    "damage": "AP",
+    "difficulty": 1,
+    "tagline": "siege mage"
+  },
+  {
+    "id": 65,
+    "name": "Zoe",
+    "roles": [
+      "MID"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "poke mid"
+  },
+  {
+    "id": 66,
+    "name": "Zyra",
+    "roles": [
+      "SUP"
+    ],
+    "damage": "AP",
+    "difficulty": 2,
+    "tagline": "zone support"
+  }
+]

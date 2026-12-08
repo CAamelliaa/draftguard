@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DraftGuard — Fearless Draft Organizer</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>DraftGuard</h1>
+      <p class="sub">Cloud9-style <strong>Fearless Draft</strong> board for League coaching prep. Synthetic/public champion list — no Riot assets.</p>
+    </div>
+    <div class="meta">
+      <label>Series best-of
+        <select id="seriesBo">
+          <option value="1">Bo1</option>
+          <option value="3" selected>Bo3</option>
+          <option value="5">Bo5</option>
+        </select>
+      </label>
+      <label>Game
+        <select id="gameIdx"></select>
+      </label>
+      <button id="btnNewSeries" type="button">New series</button>
+      <button id="btnExport" type="button" class="primary">Export brief</button>
+    </div>
+  </header>
+
+  <section class="fearless">
+    <h2>Fearless pool (already picked this series)</h2>
+    <div id="fearlessPool" class="chip-row"></div>
+  </section>
+
+  <main class="board">
+    <aside class="team blue">
+      <h2>Blue side</h2>
+      <ol id="bluePicks" class="picks"></ol>
+      <div class="bans"><h3>Bans</h3><div id="blueBans" class="chip-row"></div></div>
+    </aside>
+
+    <section class="center">
+      <div class="phase" id="phaseLabel">Pick phase</div>
+      <div class="controls">
+        <label>Role filter
+          <select id="roleFilter">
+            <option value="ALL">ALL</option>
+            <option>TOP</option><option>JG</option><option>MID</option><option>ADC</option><option>SUP</option>
+          </select>
+        </label>
+        <input id="search" type="search" placeholder="Search champion…" />
+        <div class="side-toggle">
+          <button type="button" data-side="blue" class="active">Assign → Blue</button>
+          <button type="button" data-side="red">Assign → Red</button>
+          <button type="button" data-mode="ban">Mode: Ban</button>
+          <button type="button" data-mode="pick" class="active-mode">Mode: Pick</button>
+        </div>
+      </div>
+      <div id="champGrid" class="grid"></div>
+      <div class="hints">
+        <h3>Coach hints (heuristic)</h3>
+        <ul id="hints"></ul>
+      </div>
+    </section>
+
+    <aside class="team red">
+      <h2>Red side</h2>
+      <ol id="redPicks" class="picks"></ol>
+      <div class="bans"><h3>Bans</h3><div id="redBans" class="chip-row"></div></div>
+    </aside>
+  </main>
+
+  <section class="brief">
+    <h2>Series brief</h2>
+    <pre id="briefOut"></pre>
+  </section>
+
+  <footer>
+    <p>Built for <a href="https://cloud9.devpost.com/">Cloud9 × JetBrains Sky's The Limit 2026</a> — Category 2 (LoL Macro Scouting &amp; Draft). JetBrains: open this folder in <strong>WebStorm</strong> (commit <code>.idea</code>).</p>
+  </footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
